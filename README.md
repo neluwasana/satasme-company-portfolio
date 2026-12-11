@@ -55,4 +55,7 @@ This project focuses on designing and developing the Portfolio section of the of
 **Nelu Wasana**
 
 - GitHub: [https://github.com/neluwasana](https://github.com/neluwasana)
-- LinkedIn: [https://www.linkedin.com/in/nelu-wasana](https://www.linkedin.com/in/nelu-wasana)folio
+- LinkedIn: [https://www.linkedin.com/in/nelu-wasana](https://www.linkedin.com/in/nelu-wasana)
+
+##Project Note
+This project covers only the Portfolio section of the SATASME Holdings website, not the entire website.
