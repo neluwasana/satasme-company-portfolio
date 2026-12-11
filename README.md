@@ -7,57 +7,52 @@
 <a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/l/laravel/framework" alt="License"></a>
 </p>
 
-## About Laravel
+# SATASME Holdings – Portfolio Section
 
-Laravel is a web application framework with expressive, elegant syntax. We believe development must be an enjoyable and creative experience to be truly fulfilling. Laravel takes the pain out of development by easing common tasks used in many web projects, such as:
+A modern and responsive portfolio section developed for the official SATASME Holdings website.
 
-- [Simple, fast routing engine](https://laravel.com/docs/routing).
-- [Powerful dependency injection container](https://laravel.com/docs/container).
-- Multiple back-ends for [session](https://laravel.com/docs/session) and [cache](https://laravel.com/docs/cache) storage.
-- Expressive, intuitive [database ORM](https://laravel.com/docs/eloquent).
-- Database agnostic [schema migrations](https://laravel.com/docs/migrations).
-- [Robust background job processing](https://laravel.com/docs/queues).
-- [Real-time event broadcasting](https://laravel.com/docs/broadcasting).
+## Live Website
 
-Laravel is accessible, powerful, and provides tools required for large, robust applications.
+🌐 **Website:** [https://satasme.lk](https://satasme.lk)
 
-## Learning Laravel
+🔗 **Portfolio Section:** [https://satasme.lk/projects](https://satasme.lk/projects)
 
-Laravel has the most extensive and thorough [documentation](https://laravel.com/docs) and video tutorial library of all modern web application frameworks, making it a breeze to get started with the framework.
+## About the Project
 
-In addition, [Laracasts](https://laracasts.com) contains thousands of video tutorials on a range of topics including Laravel, modern PHP, unit testing, and JavaScript. Boost your skills by digging into our comprehensive video library.
+This project focuses on designing and developing the Portfolio section of the official SATASME Holdings website. It showcases company projects through a modern and visually appealing layout, providing visitors with an engaging way to explore completed projects.
 
-You can also watch bite-sized lessons with real-world projects on [Laravel Learn](https://laravel.com/learn), where you will be guided through building a Laravel application from scratch while learning PHP fundamentals.
+**Project Scope:** This repository contains only the Portfolio section developed by me, not the complete SATASME Holdings website.
 
-## Agentic Development
+## Features
 
-Laravel's predictable structure and conventions make it ideal for AI coding agents like Claude Code, Cursor, and GitHub Copilot. Install [Laravel Boost](https://laravel.com/docs/ai) to supercharge your AI workflow:
+- Modern portfolio layout
+- Project showcase with images
+- Project titles and descriptions
+- Responsive design
+- Smooth scrolling and interactive elements
+- User-friendly interface
 
-```bash
-composer require laravel/boost --dev
+## Technologies Used
 
-php artisan boost:install
-```
+- PHP
+- Laravel
+- Blade Template Engine
+- HTML5
+- CSS3
+- JavaScript
 
-Boost provides your agent 15+ tools and skills that help agents build Laravel applications while following best practices.
+## Project Structure
 
-## Contributing
+- `app/` – Application logic
+- `resources/views/` – Blade templates
+- `resources/css/` – Stylesheets
+- `resources/js/` – JavaScript files
+- `public/images/` – Project images and assets
+- `routes/` – Application routes
 
-Thank you for considering contributing to the Laravel framework! The contribution guide can be found in the [Laravel documentation](https://laravel.com/docs/contributions).
+## Developer
 
-## Code of Conduct
+**Nelu Wasana**
 
-In order to ensure that the Laravel community is welcoming to all, please review and abide by the [Code of Conduct](https://laravel.com/docs/contributions#code-of-conduct).
-
-## Security Vulnerabilities
-
-If you discover a security vulnerability within Laravel, please send an e-mail to Taylor Otwell via [taylor@laravel.com](mailto:taylor@laravel.com). All security vulnerabilities will be promptly addressed.
-
-## License
-
-The Laravel framework is open-sourced software licensed under the [MIT license](https://opensource.org/licenses/MIT).
-# satasme-company-portfolio
-# satasme-company-portfolio
-# satasme-company-portfolio
-# satasme-company-portfolio
-# satasme-company-portfolio
+- GitHub: [https://github.com/neluwasana](https://github.com/neluwasana)
+- LinkedIn: [https://www.linkedin.com/in/nelu-wasana](https://www.linkedin.com/in/nelu-wasana)folio
