@@ -1,0 +1,16 @@
+/* ==========================================================================
+   TAILWIND CSS ENTRYPOINT & THEME CONFIGURATION
+   ========================================================================== */
+/* Load Tailwind CSS v4 core utilities */
+@import 'tailwindcss';
+
+/* Scan framework pagination Blade templates for utility class usage */
+@source '../../vendor/laravel/framework/src/Illuminate/Pagination/resources/views/*.blade.php';
+/* Scan compiled Blade views in storage for utility class usage */
+@source '../../storage/framework/views/*.php';
+
+/* Register custom sans-serif font stack token for Tailwind theme */
+@theme {
+    --font-sans: 'Instrument Sans', ui-sans-serif, system-ui, sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji',
+        'Segoe UI Symbol', 'Noto Color Emoji';
+}
